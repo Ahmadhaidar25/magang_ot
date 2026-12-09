@@ -9,7 +9,7 @@
 
       		<div class="row">
       			<div class="col-lg-12 main-chart">
-      				<h3>Data Orang Terlantar</h3>
+      				<h3>Data Orang Terlantar Di Kab.Karawang</h3>
       				<hr>
       				<br/>
       				<?php if(isset($_GET['success'])){?>
